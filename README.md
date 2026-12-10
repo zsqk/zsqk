@@ -18,7 +18,7 @@
 - [运行环境] Web-APIs (Browser)
 - [运行环境] 微信小程序
 - [运行环境] Electron latest
-- [运行环境] Node.js 24+
+- [运行环境] Node.js 26+
 - [运行环境] Deno latest
 - [运行环境] Bun latest
 - [依赖] React 18+
@@ -28,8 +28,8 @@
 - [依赖] [Day.js]
 - [依赖] [somefn]
 - [框架] Next.js latest
+- [框架] Solid 2.0 及其工具链
 - [框架] Taro 3
-- [框架] [fresh] 2.x
 - [技术] [CSS Modules]
 - [数据库] PostgreSQL 14+
 - [版本控制] Git
@@ -66,6 +66,7 @@
 - [测试] Postman
 - [语言] PHP 7
 - [框架] Lumen (PHP)
+- [框架] [fresh] 2.x
 - [前端工具] Webpack 4
 - [工具] Yarn 1
 - [Web 服务器] Nginx
