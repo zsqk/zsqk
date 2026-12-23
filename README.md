@@ -34,7 +34,7 @@
 - [框架] Solid 2.0 及其工具链
 - [框架] Taro 3
 - [技术] [CSS Modules]
-- [数据库] PostgreSQL 14+
+- [数据库] PostgreSQL 16+
 - [版本控制] Git
 - [文档语法] Markdown
 - [文档语法] reStructuredText
