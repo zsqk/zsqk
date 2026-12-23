@@ -4,7 +4,7 @@
 
 ## 技术 ⚙️
 
-关键字: 云原生, Web, TypeScript, Deno, React, PostgreSQL
+关键字: 云原生, Web, TypeScript, React, PostgreSQL
 
 团队使用开源技术, 也会向开源社区反馈.
 
@@ -19,10 +19,13 @@
 - [运行环境] 微信小程序
 - [运行环境] Electron latest
 - [运行环境] Node.js 26+
+- [包管理] pnpm
+- [包管理] jsr.io
 - [运行环境] Deno latest
 - [运行环境] Bun latest
 - [依赖] React 18+
 - [依赖] Ant-Design (antd) 6
+- [依赖] Tailwind CSS 4
 - [依赖] Ionic
 - [依赖] [Postgres.js]
 - [依赖] [Day.js]
